@@ -1,2 +1,2 @@
-# MySQL-data-analysis-portfolio
-A collection of personal data analysis projects using MySQL.
+# MySQL-data-analysis-portfolio-restaurant-analysis 
+restaurant analysis using MySQL.
